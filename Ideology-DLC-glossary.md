@@ -6,8 +6,8 @@ This page contain glossary tables of Ideology DLC
 |---   | ---         |
 | X    | Y           |
 
-### Cultues
+### Cultures (Memes)
 
 | Name | Translation |
 |---   | ---         |
-| X    | Y           |
+| cannibalism    | 食人主義           |
