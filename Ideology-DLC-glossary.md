@@ -1,5 +1,4 @@
-This page contains glossary of Ideology DLC
-
+This page contain glossary tables of Ideology DLC
 
 | Name | Translation |
 |---   | ---         |
