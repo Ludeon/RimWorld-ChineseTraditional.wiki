@@ -11,3 +11,14 @@ This page contain glossary tables of Ideology DLC
 | Name | Translation |
 |---   | ---         |
 | cannibalism    | 食人主義           |
+
+### Precepts related
+
+| Name | Translation |
+|--- | --- |
+| despised | 鄙視,低賤 |
+| don't care | 不在意 |
+| disapproved | 反對 |
+| horrible | 憎惡 |
+| prohibited | 禁止 |
+| abhorrent | 敵視 |
