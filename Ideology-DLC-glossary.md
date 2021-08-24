@@ -26,4 +26,5 @@ This page contain glossary tables of Ideology DLC
 ### Cultures
 
 | Name | Translation |
+|--- | --- |
 | Morbid | 亡者 |
