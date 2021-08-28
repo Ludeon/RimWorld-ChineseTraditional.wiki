@@ -28,4 +28,4 @@ This page contain glossary tables of Ideology DLC
 | Name | Translation | Old Translation |
 |--- | --- | ---|
 | Morbid | 亡者 |
-| Vanometric | 虛量發電機 | 虛無發電機 |
+| Vanometric | 虛量 | 虛無 |
