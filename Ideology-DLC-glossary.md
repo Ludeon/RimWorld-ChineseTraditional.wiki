@@ -25,7 +25,7 @@ This page contain glossary tables of Ideology DLC
 
 ### Cultures
 
-| Name | Translation | Old Translation|
+| Name | Translation | Old Translation |
 |--- | --- |
 | Morbid | 亡者 |
 | Vanometric | 虛量發電機 | 虛無發電機 |
