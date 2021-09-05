@@ -31,3 +31,16 @@ This page contain glossary tables of Ideology DLC
 |--- | --- | ---|
 | Morbid | 亡者 |
 | Vanometric | 虛量 | 虛無 |
+
+###IdeoPresets
+
+| Name | Translation |
+|--- | --- |
+|blinding/blindness/blind|心視|
+
+###Interaction
+
+| Name | Translation |
+|--- | --- |
+|Convert(發出者)|傳教|
+|Convert(接收者)|皈依|
