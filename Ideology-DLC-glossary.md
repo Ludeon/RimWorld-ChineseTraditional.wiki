@@ -32,13 +32,13 @@ This page contain glossary tables of Ideology DLC
 | Morbid | 亡者 |
 | Vanometric | 虛量 | 虛無 |
 
-###IdeoPresets
+### IdeoPresets
 
 | Name | Translation |
 |--- | --- |
 |blinding/blindness/blind|心視|
 
-###Interaction
+### Interaction
 
 | Name | Translation |
 |--- | --- |
