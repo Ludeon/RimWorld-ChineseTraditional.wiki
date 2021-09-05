@@ -22,6 +22,8 @@ This page contain glossary tables of Ideology DLC
 | horrible | 憎惡 |
 | prohibited | 禁止 |
 | abhorrent | 敵視 |
+|Scarification|瘢痕紋身|
+|Scarification(儀式)|紋禮|
 
 ### Cultures
 
