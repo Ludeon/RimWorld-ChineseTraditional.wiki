@@ -24,6 +24,7 @@ This page contain glossary tables of Ideology DLC
 | abhorrent | 敵視 |
 |Scarification|瘢痕紋身|
 |Scarification(儀式)|紋禮|
+|Age reversal|返老|
 
 ### Cultures
 
