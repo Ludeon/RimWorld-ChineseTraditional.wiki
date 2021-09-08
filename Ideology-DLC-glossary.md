@@ -37,7 +37,8 @@ This page contain glossary tables of Ideology DLC
 
 | Name | Translation |
 |--- | --- |
-|blinding/blindness/blind|心視|
+|blinding/blindness/blind(教徒)|除目/心視|
+|blinding/blindness/blind(非教徒)|刺瞎/失明|
 
 ### Interaction
 
