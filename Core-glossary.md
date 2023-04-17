@@ -44,7 +44,8 @@
 |ultra|高科技|
 |archotech|遠古科技|
 
-###Items_Resource_Stuff
+### Items_Resource_Stuff
+|Name|Translation|
 |---   | ---         | 
 |cloth|棉布|
 |devilstrand|魔鬼布料|
