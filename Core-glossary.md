@@ -44,3 +44,21 @@
 |ultra|高科技|
 |archotech|遠古科技|
 
+###Items_Resource_Stuff
+|---   | ---         | 
+|cloth|棉布|
+|devilstrand|魔鬼布料|
+|gold|黃金|
+|hyperweave|超級布料|
+|jade|翡翠|
+|plasteel|塑鋼|
+|silver|白銀|
+|steel|鋼鐵|
+|synthread|合成纖維|
+|uranium|鈾|
+|wood|木頭|
+|alpaca wool|羊駝毛|
+|bison wool|野牛毛|
+|megasloth wool|巨型地懶毛|
+|muffalo wool|毛牛毛|
+|sheep wool|綿羊毛|
