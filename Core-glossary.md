@@ -88,3 +88,23 @@
 |---   | ---         |
 |psychoid leaves|迷幻草|
 |smokeleaf leaves|菸葉|
+
+### PawnCapacity
+
+|Name|Translation|
+|---   | ---         |
+|blood filtration|血液過濾|
+|fluid reprocessing|液體處理器|
+|blood pumping|血液循環|
+|power generation|發電機|
+|breathing|呼吸|
+|consciousness|意識|
+|Data processing|系統運行|
+|eating|進食|
+|hearing|聽力|
+|manipulation|操作|
+|digestion|消化|
+|moving|移動|
+|sight|視力|
+|talking|交談|
+|Communication|溝通|
