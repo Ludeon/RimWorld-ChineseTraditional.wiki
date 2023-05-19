@@ -74,3 +74,10 @@
 |healer mech serum|痊癒機械液|
 |resurrector mech serum|復甦機械液|
 |thrumbo horn|獨角獸角|
+
+### Plants_Cultivated_Farm
+
+|Name|Translation|
+|---   | ---         |
+|psychoid plant|迷幻草|
+|devilstrand|魔鬼菇|
