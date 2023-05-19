@@ -1,6 +1,6 @@
 ### Hediffs_Local_Infections
 
-|Name|Translation|
+
 |---   | ---         |
 |flu|流感|
 |plague|瘟疫|
