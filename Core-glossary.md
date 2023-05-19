@@ -81,3 +81,10 @@
 |---   | ---         |
 |psychoid plant|迷幻草|
 |devilstrand|魔鬼菇|
+
+### Items_Resource_RawPlant
+
+|Name|Translation|
+|---   | ---         |
+|psychoid leaves|迷幻草|
+|smokeleaf leaves|菸葉|
